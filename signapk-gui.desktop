@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Android SignApk
+Name[zh_CN]=安卓签名
+Comment=简单APK&刷机包图形签名工具
+Exec=signapk-gui
+Icon=signapk
+Terminal=false
+Categories=Development;Utility;Qt;KDE;
+StartupWMClass=SignApkQt
